@@ -1,11 +1,7 @@
 # <div align="center">👋 Hi, I'm Harsh</div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=hmake98&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-</div>
-
-<div align="center">
-  <h3>Backend & Infrastructure Engineer • Cloud-Native Systems • Streaming & Microservices</h3>
+  <h3>Backend & Infrastructure Engineer • AI Engineering • Cloud-Native Systems • Microservices</h3>
   <p>Building production-grade systems that scale, recover, and automate themselves.</p>
 </div>
 
@@ -20,10 +16,16 @@ const harsh = {
     "Backend Architecture",
     "Microservices & Event-Driven Systems",
     "Cloud Infrastructure (AWS)",
-    "Real-time Streaming & Orchestration"
+    "AI Engineering & Agentic Workflows"
+  ],
+  currentlyLearning: [
+    "LangChain & LangGraph",
+    "RAG (Retrieval-Augmented Generation)",
+    "Langfuse (LLM observability & evals)",
+    "Claude Code-based engineering"
   ],
   currentlyWorkingOn: [
-    "On-demand game streaming infrastructure",
+    "Building my own products with Claude Code",
     "gRPC & Temporal-based systems",
     "Production-ready NestJS tooling"
   ],
@@ -37,7 +39,7 @@ const harsh = {
 };
 ```
 
-I specialize in **designing, building, and operating complex backend systems** — from **microservices and permission platforms** to **GPU-backed real-time streaming infrastructure**.
+I specialize in **designing, building, and operating complex backend systems**, from **microservices and permission platforms** to **GPU-backed real-time streaming infrastructure**. Right now I'm extending that foundation into **AI engineering**: building LLM-powered applications and turning my own product ideas into working software with **Claude Code**.
 
 I care deeply about:
 
@@ -54,7 +56,7 @@ I am fully adept at **AI-augmented development workflows**, leveraging modern AI
 * Refactor complex codebases safely
 * Explore multiple solution paths efficiently
 
-AI is treated as a **force multiplier**, not a replacement — enabling higher-quality engineering with faster iteration cycles.
+AI is treated as a **force multiplier**, not a replacement, enabling higher-quality engineering with faster iteration cycles.
 
 ---
 
@@ -65,7 +67,7 @@ AI is treated as a **force multiplier**, not a replacement — enabling higher-q
 * On-demand cloud infrastructure (auto-provision & teardown)
 * Real-time audio/video streaming pipelines
 * Developer tooling & internal frameworks
-* Scalable permission and delegation platforms
+* AI-powered products and LLM workflows (RAG, agents, observability)
 
 ---
 
@@ -103,5 +105,7 @@ AI is treated as a **force multiplier**, not a replacement — enabling higher-q
 ---
 
 <div align="center">
-  <h3>⚡ Build systems that survive real traffic ⚡</h3>
+  <h3>Thanks for stopping by</h3>
+  <p>Building reliable backend systems and learning to build with AI.</p>
+  <p><a href="mailto:harsh.make1998@gmail.com">Say hello</a></p>
 </div>
