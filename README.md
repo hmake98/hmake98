@@ -15,4 +15,4 @@ Node.js · NestJS · GraphQL · gRPC · Temporal · PostgreSQL · MongoDB · Red
 Learning LLM tooling (LangChain, RAG) and building my own products with Claude Code.
 
 ## 📬 Contact
-[LinkedIn](https://linkedin.com/in/hmake98) · [Instagram](https://instagram.com/hmake98) · harsh.make1998@gmail.com
+[LinkedIn](https://linkedin.com/in/hmake98) · [Instagram](https://instagram.com/heinharsh) · harsh.make1998@gmail.com
