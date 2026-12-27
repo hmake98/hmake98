@@ -1,4 +1,4 @@
-name: Refresh public profile stats
+name: Refresh profile
 
 on:
   schedule:
@@ -7,37 +7,40 @@ on:
   push:
     branches: [main]
     paths:
-      - .github/workflows/profile-stats.yml
-      - scripts/update_stats.py
+      - .github/workflows/profile.yml
+      - scripts/**
 
 permissions:
   contents: write
 
 concurrency:
-  group: profile-stats-${{ github.ref }}
+  group: profile
   cancel-in-progress: false
 
 jobs:
   refresh:
     if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           ref: ${{ github.ref_name }}
-      - name: Generate SVG from the GitHub REST API
+      - name: Install the font tools
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet --require-hashes -r scripts/requirements.txt
+      - name: Build the README and artwork from public GitHub data
         env:
           GH_TOKEN: ${{ github.token }}
-          PROFILE_OWNER: ${{ github.repository_owner }}
-        run: python3 scripts/update_stats.py
-      - name: Publish changed stats
+        run: '"$RUNNER_TEMP/venv/bin/python" scripts/build_profile.py'
+      - name: Publish changes
         run: |
-          if git diff --quiet -- assets/github-stats.svg; then
+          git add README.md assets
+          if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/github-stats.svg
-          git commit -m 'Refresh public profile stats'
+          git commit -m 'Refresh profile stats'
           git push origin "HEAD:$GITHUB_REF"
