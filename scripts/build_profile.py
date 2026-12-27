@@ -31,6 +31,7 @@ NOW = datetime.now(timezone.utc)
 ASOF = f'{NOW.day} {NOW:%b %Y}'
 
 # ---------- text ----------
+ROLES = ['Senior fullstack engineer', 'Forward deployed engineer', 'Senior backend engineer']
 TOOLS = [
     ('Services', ['Node.js', 'NestJS', 'GraphQL', 'gRPC', 'Temporal']),
     ('Data & messaging', ['PostgreSQL', 'MongoDB', 'Redis', 'RabbitMQ']),
@@ -235,8 +236,8 @@ def build(m):
     def elbow(s, x, y): s.path(f'M{n(x)} {n(y-fs*.95)}V{n(y-fs*.32)}H{n(x+cw*1.3)}', 'dim', 1.3)
 
     # 1 header
-    H = 254 if m else 300
-    s = panel(H, 'Harsh Makwana, backend engineer. Ahmedabad, India. 6+ years building distributed systems.', first=True)
+    H = 292 if m else 326
+    s = panel(H, 'Harsh Makwana. ' + ', '.join(ROLES) + '. Ahmedabad, India. 6+ years building distributed systems.', first=True)
     bh = 30 if m else 38
     s.path(f'M1 {bh}V12Q1 1 12 1H{W-12}Q{W-1} 1 {W-1} 12V{bh}Z', None, fill='bar'); s.path(f'M1 {bh}H{W-1}', 'line', cap='butt')
     for i, c in enumerate(('acc', 'b2', 'b5')): s.circ(X + 2 + i * (13 if m else 16), bh / 2, 3.6 if m else 4.5, c)
@@ -258,18 +259,18 @@ def build(m):
             g = ''.join(f'<rect x="{sx+c*q}" y="{sy+r_*q}" width="{q}" height="{q}" style="fill:var(--b{b})"/>' for c, b in enumerate(row) if b != '.')
             s.raw(f'<g class="sway">{g}</g>' if r_ < 3 else g)
     y = gy + 7 * px + (30 if m else 42)
-    rows = [('role', 'Backend engineer'), ('focus', 'Distributed systems and cloud' if not m else 'Distributed systems, cloud'), ('uptime', '6+ years'), ('cwd', 'Ahmedabad, India')]
+    roles = [('' if i else 'role', t) for i, t in enumerate(ROLES)]
+    facts = [('focus', 'Distributed systems and cloud' if not m else 'Distributed systems, cloud'), ('uptime', '6+ years'), ('cwd', 'Ahmedabad, India')]
     if m:
         s.text(X, y, 'Harsh Makwana', F, 17, 'ink', 700); y += 24
-        for k, t in rows: s.text(X, y, k, F, fs, 'dim'); s.text(X + 8 * cw, y, t, F, fs, 'ink'); y += lh
+        for k, t in roles + facts: s.text(X, y, k, F, fs, 'dim'); s.text(X + 8 * cw, y, t, F, fs, 'ink'); y += lh
         for r_, row in enumerate(leaf):
             for c, b in enumerate(row):
                 if b != '.': s.rect(W - X - 38 + c * 4, gy + 14 + r_ * 4, 4, 4, 'b' + b)
     else:
         s.text(X, y, 'Harsh Makwana', F, 22, 'ink', 700); y += 32
-        for i, (k, t) in enumerate(rows):
-            xx = X + 460 * (i % 2); yy = y + (i // 2) * 26
-            s.text(xx, yy, k, F, fs, 'dim'); s.text(xx + 8 * cw, yy, t, F, fs, 'ink')
+        for xx, rows in ((X, roles), (X + 460, facts)):
+            for i, (k, t) in enumerate(rows): s.text(xx, y + i * 26, k, F, fs, 'dim'); s.text(xx + 8 * cw, y + i * 26, t, F, fs, 'ink')
     out.append(('header', s, 100, 'https://hmake.dev'))
 
     # 2 about as a worked task list
