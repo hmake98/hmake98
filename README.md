@@ -1,23 +1,25 @@
-# 👋 Hi, I'm Harsh
+[![Harsh · Backend engineer · hmake98](assets/terminal.svg)](https://github.com/hmake98)
 
-Backend engineer with 6+ years of experience building distributed systems and cloud infrastructure.
+I build distributed systems, event-driven services, and cloud infrastructure. My work includes durable workflows, on-demand AWS infrastructure, and real-time audio and video pipelines.
 
-## 🛠️ What I do
-- Design backend services and event-driven systems
-- Build workflows and services with Temporal, gRPC, and NestJS
-- Run on-demand infrastructure on AWS
-- Build real-time audio/video streaming pipelines
+### `❯ stack`
 
-## ⚙️ Stack
-Node.js · NestJS · GraphQL · gRPC · Temporal · PostgreSQL · MongoDB · Redis · RabbitMQ · AWS · Docker · Kubernetes
+**Services** · Node.js, NestJS, Temporal, gRPC, GraphQL<br>
+**Data & messaging** · PostgreSQL, MongoDB, Redis, RabbitMQ<br>
+**Infrastructure** · AWS, Docker, Kubernetes
 
-## 🌱 Now
-Learning LLM tooling (LangChain, RAG).
+### `❯ projects`
 
-## 🌿 Outside work
-- Building hobby projects with Claude agentic workflows in my free time
-- Gardening and learning the science behind plants
-- Traveling to new places and exploring local food
+- [`rmq-board`](https://github.com/hmake98/rmq-board) · RabbitMQ dashboard for monitoring queues, inspecting messages, and publishing.
+- [`fastify-typescript`](https://github.com/hmake98/fastify-typescript) · Fastify and TypeScript starter with Prisma.
+- [`nestjs-starter`](https://github.com/hmake98/nestjs-starter) · NestJS starter with authentication, Prisma, Redis, and BullMQ.
 
-## 📬 Contact
-[LinkedIn](https://linkedin.com/in/hmake98) · [Instagram](https://instagram.com/heinharsh) · harsh.make1998@gmail.com
+### `❯ github --public`
+
+[![GitHub snapshot showing public repository, star, and fork totals](assets/github-stats.svg)](https://github.com/hmake98?tab=repositories)
+
+GitHub Actions refreshes these totals weekly for my public, non-fork repositories. Private contributions are excluded.
+
+### `❯ contact`
+
+[LinkedIn](https://linkedin.com/in/hmake98) · [Instagram](https://instagram.com/heinharsh) · [harsh.make1998@gmail.com](mailto:harsh.make1998@gmail.com)
